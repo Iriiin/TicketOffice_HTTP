@@ -1,0 +1,9 @@
+{
+  "email": "bad@mail.ru",
+  "phone": "123",
+  "ownerName": "Ошибка",
+  "type": "INDIVIDUAL",
+  "eventName": "Pickme Fest",
+  "zoneType": "VIP",
+  "baseCost": -5
+}

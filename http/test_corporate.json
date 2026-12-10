@@ -1,0 +1,11 @@
+{
+  "email": "hr@pickme.ru",
+  "phone": "+79119650001",
+  "ownerName": "ООО Пикми",
+  "type": "CORPORATE",
+  "eventName": "Pickme Fest",
+  "zoneType": "FanZone",
+  "baseCost": 5000,
+  "seatsCount": 12,
+  "balance": 100000
+}

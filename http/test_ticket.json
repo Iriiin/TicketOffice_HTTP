@@ -1,0 +1,16 @@
+{
+  "email": "irina@mail.ru",
+  "phone": "+7 921 555-12-34",
+  "ownerName": "Ирина Магедова",
+  "type": "INDIVIDUAL",
+  "eventName": "Pickme Fest",
+  "zoneType": "VIP",
+  "baseCost": 15000,
+  "options": [
+    { "code": "EARLY", "name": "Ранний вход", "cost": 800 },
+    { "code": "MERCH", "name": "Мерч-пакет", "cost": 1500 }
+  ],
+  "promoCode": "STUDENT10",
+  "promoDiscount": 10,
+  "balance": 60000
+}
